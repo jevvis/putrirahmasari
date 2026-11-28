@@ -1,0 +1,49 @@
+{
+  "namaBerkas": "Portofolio-Putri-Rahmasari",
+  "namaBaris": [
+    "Putri",
+    "Rahmasari"
+  ],
+  "gelar": "",
+  "namaLengkap": "Putri Rahmasari",
+  "tahun": "2026",
+  "email": "",
+  "telepon": "",
+  "linkedin": "",
+  "kota": "Medan, Sumatera Utara",
+  "angka": {
+    "ipk": "4.00",
+    "medal": "3.66",
+    "org": "6",
+    "toefl": "3"
+  },
+  "praktik": [
+    0,
+    0,
+    3,
+    4,
+    3,
+    0
+  ],
+  "halamanPraktik": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "organisasi": [
+    {
+      "foto": 2
+    }
+  ],
+  "kemampuanPersonal": 6,
+  "bidangPraktik": 3
+}

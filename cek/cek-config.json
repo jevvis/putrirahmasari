@@ -1,0 +1,39 @@
+{
+  "banned": [
+    "salma",
+    "bhakti husada",
+    "sukamaju",
+    "harapan sehat",
+    "kesehatan cendekia",
+    "\\bners\\b",
+    "fiktif",
+    "templat perawat",
+    "example\\.com",
+    "nursing",
+    "surakarta",
+    "hrdworking",
+    "xxx",
+    "812-0000",
+    "linkedin\\.com/in",
+    "kmenkes",
+    "manejemen",
+    "risisko"
+  ],
+  "must": [
+    "Putri Rahmasari",
+    "Poltekkes Kemenkes Medan",
+    "4.00",
+    "3.66",
+    "ADAM MALIK",
+    "SYLVANY",
+    "GUNUNG TINGGI",
+    "LABUHAN DELI",
+    "TUTUN SEHATI",
+    "PUSKESMAS DENAI",
+    "NHVSC",
+    "NHPEO",
+    "Penulis Pustaka",
+    "UKM",
+    "SOAP"
+  ]
+}
