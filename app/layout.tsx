@@ -15,11 +15,11 @@ const oswald = Oswald({
 
 
 export const metadata: Metadata = {
-  title: 'Putri Rahmasari | Portofolio Profesi Bidan & Praktik Klinik',
+  title: 'Putri Rahmasari, S.Tr.Keb, Bdn | Portofolio Bidan & Praktik Klinik',
   description: 'Lulusan Profesi Bidan Poltekkes Kemenkes Medan dengan pengalaman praktik klinis di rumah sakit, puskesmas, dan klinik.',
   keywords: ['Putri Rahmasari', 'Bidan', 'Profesi Bidan', 'Kebidanan', 'Poltekkes Kemenkes Medan', 'Medan'],
   openGraph: {
-    title: 'Putri Rahmasari | Portofolio Profesi Bidan & Praktik Klinik',
+    title: 'Putri Rahmasari, S.Tr.Keb, Bdn | Portofolio Bidan & Praktik Klinik',
     description: 'Profesi Bidan | Praktik Klinik Kebidanan',
     type: 'website',
   },

@@ -72,7 +72,7 @@ export default function Intro() {
           <path className="intro-cap-line" d="M80 6a34 34 0 1 1 0 68a34 34 0 1 1 0-68Z" pathLength="100" />
           <path className="intro-cap-mid" d="M74 24h12v10h10v12H86v10H74V46H64V34h10Z" pathLength="100" />
         </svg>
-        <p className="intro-name">Putri Rahmasari</p>
+        <p className="intro-name">Putri Rahmasari, S.Tr.Keb, Bdn</p>
         <p className="intro-role">PROFESI BIDAN</p>
       </div>
 

@@ -7,7 +7,7 @@ import cfg from '@/lib/print.json'
 /**
  * Versi PDF (halaman /cetak). Berkas PDF dibuat dari halaman ini dengan `npm run pdf`,
  * lalu diunduh lewat tombol "PDF" di header. Situs utama tidak memuat komponen ini.
- * 11 halaman A4 lanskap: gelap, hijau, dan terang bergantian; huruf Oswald raksasa; motif gelombang.
+ * 12 halaman A4 lanskap: gelap, hijau, dan terang bergantian; huruf Oswald raksasa; motif gelombang.
  * Teks dari kamus yang sama dengan situs; nama, kontak, angka, dan jumlah foto dari lib/print.json.
  */
 const INK = '#0a0a0a'
@@ -21,7 +21,7 @@ const MUTED = '#5c5c5c'
 const OSW = 'var(--font-oswald), Impact, sans-serif'
 const GREEN_BG = `linear-gradient(160deg, ${EMD} 0%, ${EMX} 100%)`
 
-const TOTAL = 11
+const TOTAL = 12
 const PH = '209.6mm' // tinggi halaman
 
 const list = (n: number) => Array.from({ length: n }, (_, k) => k + 1)
@@ -51,7 +51,7 @@ function Page({ n, tone, foot, children }: { n: number; tone: Tone; foot?: strin
         {children}
       </div>
       <footer className="pd-foot" style={{ color: footer, borderColor: footer, zIndex: 5 }}>
-        <span>{cfg.namaLengkap.toUpperCase()}</span>
+        <span>{cfg.namaLengkap.toUpperCase()}, {cfg.gelar}</span>
         <span>{String(n).padStart(2, '0')} / {TOTAL}</span>
       </footer>
     </section>
@@ -318,9 +318,11 @@ export default function PrintDocument() {
                   <div style={{ display: 'grid', gridTemplateRows: '40mm 40mm', gap: '3mm' }}>
                     {[1, 2].map((m) => <Photo key={m} src={`/galeri/proj-1-${m}.jpg`} w="100%" h="40mm" style={{ borderRadius: '4mm' }} />)}
                   </div>
+                ) : i === 3 ? (
+                  <Photo src="/galeri/proj-3-1.jpg" w="100%" h="83mm" pos="56% center" style={{ borderRadius: '4mm' }} />
                 ) : (
                   <div style={{ height: '83mm', borderRadius: '5mm', background: INK, color: '#fff', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', padding: '8mm' }}>
-                    <p style={{ fontFamily: OSW, fontSize: '46pt', fontWeight: 700, lineHeight: 1, color: EMB }}>{i === 2 ? '2025' : '2022'}</p>
+                    <p style={{ fontFamily: OSW, fontSize: '46pt', fontWeight: 700, lineHeight: 1, color: EMB }}>2025</p>
                     <p style={{ fontFamily: OSW, fontSize: '17pt', fontWeight: 700, lineHeight: 1.2, textTransform: 'uppercase', marginTop: 8 }}>{t(`proj.${i}.role`)}</p>
                   </div>
                 )}
@@ -334,8 +336,23 @@ export default function PrintDocument() {
         </div>
       </Page>
 
-      {/* 9. Sertifikat */}
-      <Page n={9} tone="paper">
+      {/* 9. Kegiatan lapangan */}
+      <Page n={9} tone="dark">
+        <div style={{ position: 'relative', display: 'grid', gridTemplateColumns: '98mm minmax(0, 1fr)', gap: '10mm', height: '100%' }}>
+          <div style={{ alignSelf: 'center' }}>
+            <Label c={EMB}>{t('act.3.role')}</Label>
+            <Title size="25pt">{t('act.3.inst')}</Title>
+            <p style={{ fontFamily: OSW, fontSize: '15pt', fontWeight: 600, color: EMB, marginTop: 10 }}>{t('act.3.period')}</p>
+            <p style={{ fontSize: '9.6pt', fontWeight: 700, color: '#a7f3d0', marginTop: 5, lineHeight: 1.45 }}>{t('act.3.sub')} · {t('act.3.loc')}</p>
+            <Bullets text={t('act.3.desc')} size="12pt" color="#ecfdf5" />
+            <p style={{ fontSize: '8.6pt', fontWeight: 800, color: EMB, marginTop: 10, lineHeight: 1.6 }}>{parts(t('act.3.tags')).join('  ·  ')}</p>
+          </div>
+          <Photo src="/galeri/act-3-1.jpg" w="161mm" h="90.6mm" style={{ borderRadius: '5mm', alignSelf: 'center' }} />
+        </div>
+      </Page>
+
+      {/* 10. Sertifikat */}
+      <Page n={10} tone="paper">
         <div style={{ position: 'relative' }}>
           <Head tone="paper" label={t('awards.label')} title={t('awards.title')} sub={t('awards.sub')} />
           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', columnGap: '9mm', rowGap: '5mm', marginTop: '6mm' }}>
@@ -353,8 +370,8 @@ export default function PrintDocument() {
         </div>
       </Page>
 
-      {/* 10. Kemampuan & bidang praktik */}
-      <Page n={10} tone="paper">
+      {/* 11. Kemampuan & bidang praktik */}
+      <Page n={11} tone="paper">
         <div style={{ position: 'relative', display: 'grid', gridTemplateColumns: '122mm 1fr', gap: '12mm', height: '100%' }}>
           <div style={{ background: INK, color: '#fff', borderRadius: '6mm', padding: '9mm' }}>
             <Label c={EMB}>{t('skills.label')}</Label>
@@ -395,8 +412,8 @@ export default function PrintDocument() {
         </div>
       </Page>
 
-      {/* 11. Kontak */}
-      <Page n={11} tone="dark">
+      {/* 12. Kontak */}
+      <Page n={12} tone="dark">
         <div style={{ position: 'absolute', right: '-10mm', bottom: '-34mm', width: '150mm', height: '150mm', borderRadius: '50%', background: 'radial-gradient(circle, rgba(16,185,129,.6) 0%, rgba(16,185,129,.16) 50%, rgba(16,185,129,0) 70%)' }} />
         <div style={{ position: 'relative', height: '100%' }}>
           <Label c={EMB}>{t('contact.label')}</Label>
@@ -408,6 +425,7 @@ export default function PrintDocument() {
               ['EMAIL', cfg.email],
               ['WHATSAPP', cfg.telepon],
               ['LINKEDIN', cfg.linkedin],
+              ['INSTAGRAM', cfg.instagram],
               [t('contact.location'), t('contact.city')],
             ].filter(([, v]) => v).map(([k, v], idx) => (
               <div key={k} style={{ display: 'grid', gridTemplateColumns: '28mm 1fr', alignItems: 'center', border: `1px solid ${EM}`, borderRadius: 99, padding: '2.6mm 6mm', background: idx === 0 ? EM : 'rgba(255,255,255,.04)', color: idx === 0 ? INK : '#fff' }}>

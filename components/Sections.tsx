@@ -744,10 +744,10 @@ export function AboutSection() {
             
             {/* Header: Photo + Name + Stats */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 mb-10">
-              <img src="/profile.png" alt="Putri Rahmasari" className="w-24 h-24 rounded-full object-cover object-top border-[3px] border-[var(--card-border)] bg-[var(--card-bg)] shrink-0 shadow-lg" />
+              <img src="/profile.png" alt="Putri Rahmasari, S.Tr.Keb, Bdn" className="w-24 h-24 rounded-full object-cover object-top border-[3px] border-[var(--card-border)] bg-[var(--card-bg)] shrink-0 shadow-lg" />
               <div>
                 <div className="flex items-center gap-2 mb-3">
-                  <h3 className="text-xl md:text-2xl font-bold tracking-wide">PUTRI RAHMASARI</h3>
+                  <h3 className="text-xl md:text-2xl font-bold tracking-wide">PUTRI RAHMASARI, S.Tr.Keb, Bdn</h3>
                   <svg width="20" height="20" viewBox="0 0 24 24" className="text-emerald-500 fill-current">
                     <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"></path>
                   </svg>

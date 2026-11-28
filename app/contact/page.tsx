@@ -2,8 +2,8 @@ import Navbar from '@/components/Navbar'
 import Contact from '@/components/Contact'
 
 export const metadata = {
-  title: 'Kontak | Putri Rahmasari',
-  description: 'Hubungi Putri Rahmasari',
+  title: 'Kontak | Putri Rahmasari, S.Tr.Keb, Bdn',
+  description: 'Hubungi Putri Rahmasari, S.Tr.Keb, Bdn',
 }
 
 export default function ContactPage() {
@@ -19,7 +19,7 @@ export default function ContactPage() {
       {/* Footer */}
       <footer className="py-8 px-4 text-center border-t border-[var(--card-border)]">
         <p className="text-[var(--muted)] text-sm">
-          © {new Date().getFullYear()} Putri Rahmasari. All rights reserved.
+          © {new Date().getFullYear()} Putri Rahmasari, S.Tr.Keb, Bdn. All rights reserved.
         </p>
       </footer>
     </main>

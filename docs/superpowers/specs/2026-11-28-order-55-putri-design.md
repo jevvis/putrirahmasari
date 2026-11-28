@@ -37,3 +37,16 @@ dan "3 kompetisi" (dihitung dari CV), terjemahan Inggris.
 6. Sertifikat LISTAKA.ID (Oktober 2026) dan piagam entri data BIAN (November 2022) tidak ada di CV; dipasang.
 7. Dua pelatihan di CV tidak punya sertifikat atau foto. NHPEO dan lomba cerpen tidak punya foto.
 8. Foto kompetisi September 2024 cocok dengan tanggal NHVSC (EXIF 4 — 5 September 2024).
+
+## Jawaban klien (28 Nov 2026)
+- Nomor HP, email, dan Instagram dipasang; tidak ada LinkedIn. Parameter pelacak pada tautan Instagram dibuang.
+- Nama memakai gelar S.Tr.Keb, Bdn.
+- Penempatan foto praktik disetujui. Tidak ada dokumentasi RSUP Adam Malik, RSU Sylvany, dan Puskesmas Denai.
+- Foto menyampaikan materi di aula dipasang sebagai lomba public speaking NHPEO (keterangan klien). Catatan: pembicara
+  memakai jas hijau seperti foto praktik 2026, sedangkan NHPEO di CV berlangsung Maret 2022.
+- Foto bertanda Kecamatan Sunggal (13 Maret 2026): konseling dan pemberian tablet tambah darah pada ibu hamil.
+  Kegiatan ini tidak ada di CV, jadi dibuat kartu kegiatan tersendiri; wajah ibu hamil diburamkan, keterangan lokasi
+  di bagian bawah foto terpotong saat dibingkai dan ditulis sebagai teks.
+- Sertifikat di luar CV boleh ditampilkan. Wajah teman dan petugas boleh tampil (sudah ada izin).
+- Foto diri baru disebut ada di link Drive; link belum diterima, foto profil masih dari CV.
+- PDF menjadi 12 halaman.

@@ -293,9 +293,9 @@ export function OrganisationGallery() {
 }
 
 export function ProjectGallery() {
-  return <Gallery prefix="proj" sectionId="community" showCta={false} imageSets={sets('proj', [2, 0, 0])} />
+  return <Gallery prefix="proj" sectionId="community" showCta={false} imageSets={sets('proj', [2, 0, 1])} />
 }
 
 export function ActivityGallery() {
-  return <Gallery prefix="act" sectionId="activities" showCta={false} imageSets={sets('act', [0, 0])} />
+  return <Gallery prefix="act" sectionId="activities" showCta={false} imageSets={sets('act', [0, 0, 1])} />
 }

@@ -90,6 +90,13 @@ const projects = [
     framework: "WIRAUSAHA MUDA NUSANTARA 2025",
     techStack: ["Training", "Public Speaking"],
   },
+  {
+    number: "13",
+    title: { id: "Konseling & Pemberian Tablet Tambah Darah", en: "Counselling & Iron Tablet Distribution" },
+    description: { id: "Konseling dan pemberian tablet tambah darah kepada ibu hamil.", en: "Counselling and iron supplement tablets for pregnant women." },
+    framework: "KECAMATAN SUNGGAL 2026",
+    techStack: ["Counselling", "Maternal"],
+  },
 ]
 
 export default function ProjectList() {
